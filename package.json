@@ -4,7 +4,7 @@
   "description": "Synchronize scroll positions across multiple scrollable containers",
   "main": "dist/index.js",
   "publishConfig": {
-    "access": "public"
+    "access": "restricted"
   },
   "scripts": {
     "clean": "rimraf ./dist",
