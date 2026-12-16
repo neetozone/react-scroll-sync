@@ -27,10 +27,11 @@ raise_pr() {
   git add package.json package-lock.json
   git commit -m "Bump version"
   git push --set-upstream origin bump-version
-  gh pr create -B master -H bump-version -t "Bump version" -b "This is an automated PR." -l instant-mergepr -a @me
+  gh pr create -B master -H bump-version -t "Bump version" -b "This is an automated PR." -l instant-mergepr
 }
 
 install_gh
+export GH_TOKEN="${GH_TOKEN:-${GITHUB_ACCESS_TOKEN#x-access-token:}}"
 
 LATEST_COMMIT_SHA=$(git log -1 --pretty=format:"%H")
 echo "Latest commit SHA: $LATEST_COMMIT_SHA"
