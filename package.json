@@ -1,5 +1,5 @@
 {
-  "name": "@bigbinary/react-scroll-sync",
+  "name": "@neetohq/react-scroll-sync",
   "version": "0.1.0",
   "description": "Synchronize scroll positions across multiple scrollable containers",
   "main": "dist/index.js",
