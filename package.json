@@ -26,15 +26,15 @@
   "pre-commit": "lint:staged",
   "repository": {
     "type": "git",
-    "url": "https://github.com/bigbinary/react-scroll-sync.git"
+    "url": "https://github.com/neetozone/react-scroll-sync.git"
   },
   "keywords": [],
   "author": "Andrey Okonetchnikov, Bigbinary",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/bigbinary/react-scroll-sync/issues"
+    "url": "https://github.com/neetozone/react-scroll-sync/issues"
   },
-  "homepage": "https://github.com/bigbinary/react-scroll-sync#readme",
+  "homepage": "https://github.com/neetozone/react-scroll-sync#readme",
   "eslintConfig": {
     "extends": "okonet",
     "rules": {

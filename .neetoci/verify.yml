@@ -1,0 +1,28 @@
+version: v1.0
+
+fail_fast: true
+
+reuse_landed_pull_request_run: true
+
+plan: standard-2
+
+global_job_config:
+  prologue:
+    commands:
+      - neetoci-version node 22.13
+      - checkout
+      - npm ci --ignore-scripts
+
+blocks:
+  - name: "Build"
+    dependencies: []
+    task:
+      jobs:
+        - name: Build
+          commands:
+            - npm run build
+
+triggers:
+  - event: branch
+    branch_name: master
+  - event: pull_request
