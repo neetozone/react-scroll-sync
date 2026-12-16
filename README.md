@@ -16,13 +16,13 @@ MIT
 ## Installation
 
 ```bash
-npm install --save react-scroll-sync
+npm install --save @neetohq/react-scroll-sync
 ```
 ## Usage
 
 ```jsx
 import React, {Component} from 'react';
-import { ScrollSync, ScrollSyncPane } from 'react-scroll-sync';
+import { ScrollSync, ScrollSyncPane } from '@neetohq/react-scroll-sync';
 
 export default class MyComponent extends Component {
     
