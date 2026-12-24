@@ -74,8 +74,8 @@
     "webpack": "2.7.0"
   },
   "peerDependencies": {
-    "react": "16.x || 17.x || 18.x",
-    "react-dom": "16.x || 17.x || 18.x"
+    "react": "16.x || 17.x || 18.x || 19.x",
+    "react-dom": "16.x || 17.x || 18.x || 19.x"
   },
   "dependencies": {
     "prop-types": "^15.5.7"
